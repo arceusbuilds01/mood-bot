@@ -15,4 +15,5 @@ I finally got **DRC Check Complete - No issues found**, saved the board (`Ctrl+S
 * I fixed `0mil` clearance overlaps between `OLED_SCL` and `GND` near `CN1` and `U2`
 * I connected the last isolated `GND` pads (`U2` and `CN1`) and rebuilt the copper pour (`Shift+B`)
 * I verified 0 DRC errors and exported `Gerber_PCB1_2026-12-04.zip`
+<img width="1914" height="974" alt="image" src="https://github.com/user-attachments/assets/8eecf4dc-8695-4fac-8e44-6bb4cd615af4" />
 
