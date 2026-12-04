@@ -5,7 +5,7 @@ A small desk mood tracking robot with an OLED display, LEDs, and a nodding head 
 - Shows a face or mood label on a small OLED screen and shifts LED colors.
 - Moves a single servo for gentle nod or tilt when a mood is selected.
 
-##Planned Hardware and software
+## Planned Hardware and software
 - **Microcontroller:** ESP32-C3 (or RP2040)
 - **Display and Lights:** 0.96" I2C OLED + LEDs
 - **Motion:** 1 micro servo
