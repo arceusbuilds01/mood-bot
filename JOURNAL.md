@@ -22,3 +22,11 @@ I finally got **DRC Check Complete - No issues found**, saved the board (`Ctrl+S
 * I connected the last isolated `GND` pads (`U2` and `CN1`) and rebuilt the copper pour (`Shift+B`)
 * I verified 0 DRC errors and exported `Gerber_PCB1_2026-12-04.zip`
 <img width="1914" height="872" alt="drcverified" src="https://github.com/user-attachments/assets/d9cc5bce-a632-4de3-ac18-23e73c792d00" />
+
+## December 5, 2026: made the BOM (6 hrs)
+
+Worked on the bom and repo setup for mood-bot today. went through parts for the esp32-c3 supermini, oled screen, sg90 servo, ws2812b leds, 0805 caps, 6x6mm smd buttons, headers, dupont wires, usb-c data cable, and a cheap 60w soldering kit.
+
+checked which stuff makes sense from lcsc vs Daraz nepal and added a rough shipping line so the total isn't way off. swapped out bad search links for direct product links and fixed the button part to smd so it actually matches the board.
+
+put the finished BOM.csv in the repo and started adding the bom table and file links into README.md. still need to double check the gerber zip, confirm how hack club handles daraz receipts in nepal, and start on the 3d enclosure and code tests once parts get sorted.
