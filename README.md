@@ -1,4 +1,4 @@
-# mood-bot
+# moodbot
 A small desk mood tracking robot with an OLED display, LEDs, and a nodding head built for Hack Club Fabricate.
 ## What It Does
 - Lets me log or cycle through moods using physical buttons.
@@ -11,7 +11,7 @@ A small desk mood tracking robot with an OLED display, LEDs, and a nodding head 
 - **Motion:** 1 micro servo
 - **Enclosure:** Custom PCB
 ## Status
-Work in Progress-setting up the repository, schematic, 3D design, and build journal.
+Work in Progress,setting up the repository, schematic, 3D design, and build journal.
 
 ## Bill of Materials
 
