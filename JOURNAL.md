@@ -30,3 +30,21 @@ Worked on the bom and repo setup for moodbot today. went through parts for the E
 checked which stuff makes sense from lcsc vs Daraz nepal and added a rough shipping line so the total isn't way off. swapped out bad search links for direct product links and fixed the button part to smd so it actually matches the board.
 
 put the finished BOM.csv in the repo and started adding the bom table and file links into README.md. still need to double check the gerber zip, confirm how hack club handles daraz receipts in nepal, and start on the 3D enclosure and code tests once parts get sorted.
+
+# Build Log: Moodbot Enclosure & Mechanical Sanity Check(7 hrs)
+
+## Date: December 6, 2026
+
+Today was supposed to be a chill CAD session. Instead, I spent half the afternoon arguing with physics and three tiny right angle switches (`SW-TH_4P-L7.5`) that decided to hide behind the enclosure wall like they are avoiding taxes.
+
+### What Actually Happened
+* **Touch & Gesture Reality Check:** Briefly considered making the robot react to hand waves and taps like a futuristic sci-fi companion, then remembered my PCB is already routed and exported. Future problem.
+* **The Great Button Betrayal:** Realized my right angle switches sit recessed from the case wall with almost zero gap for plungers or levers. Briefly stared at the four plastic rivets on the switch face wondering if they were extra pins (spoiler: they are not, glad I checked before soldering anything to them).
+* **The Wiring Pivot:** Gave up on fancy 3D printed mechanical levers and decided to wire all 3 switches off board with 6 leads total (2 per switch). Less CAD pain, slightly more soldering later.
+* **Tilting Head Arc:** Started designing a tilting head to house the OLED screen using a micro servo (SG90) on one side and a pivot pin on the other. Also mapped out a slack loop for the 4 OLED wires across the hinge axis so the robot does not decapitate its own display every time it nods.
+<img width="1903" height="919" alt="image" src="https://github.com/user-attachments/assets/bed7c475-1cd0-4be8-80b0-551942b86fd5" />
+
+### Current Status
+* Buttons: Solved via off board wires.
+* Head: Tilting mechanism planned out in Onshape, Section View is keeping me honest.
+* Mental state: Ready to print something before I change my mind again.(watched a lot of tutorials on youtube but I am still clueless.):(
