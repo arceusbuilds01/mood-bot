@@ -5,7 +5,7 @@ Right now the plan is to use an ESP32, a small OLED screen for pixel faces, a fe
 
 
 
-## December 4, 2026 — Hit 0 DRC errors & exported the Gerber zip (~6 hours)
+## December 4, 2026 — Hit 0 DRC errors & exported the Gerber zip (~6 hrs)
 
 I spent around six hours on the Mood Tracker Robot PCB today, mostly untangling the last couple of `GND` connection errors and `0mil` clearance overlaps squeezed between `U2` and `CN1`. Tight spacing kept pinching off the ground pour, and `Alt+W` kept triggering browser shortcuts, so I stripped out the crowded tracks, manually routed the isolated ground pins, and rebuilt the copper pour (`Shift+B`).
 <img width="1221" height="814" alt="Screenshot 2026-12-05 143638" src="https://github.com/user-attachments/assets/592e469e-cd62-4350-a4a8-a6c2ca9c9c85" />
@@ -31,9 +31,9 @@ checked which stuff makes sense from lcsc vs Daraz nepal and added a rough shipp
 
 put the finished BOM.csv in the repo and started adding the bom table and file links into README.md. still need to double check the gerber zip, confirm how hack club handles daraz receipts in nepal, and start on the 3D enclosure and code tests once parts get sorted.
 
-# Build Log: Moodbot Enclosure & Mechanical Sanity Check(7 hrs)
+# Build Log: Moodbot Enclosure & Mechanical Sanity Check
 
-## Date: December 6, 2026
+## Date: December 6, 2026(7 hrs)
 
 Today was supposed to be a chill CAD session. Instead, I spent half the afternoon arguing with physics and three tiny right angle switches (`SW-TH_4P-L7.5`) that decided to hide behind the enclosure wall like they are avoiding taxes.
 
