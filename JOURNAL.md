@@ -7,7 +7,7 @@ Right now the plan is to use an ESP32, a small OLED screen for pixel faces, a fe
 
 ## December 4, 2026 — Hit 0 DRC errors & exported the Gerber zip (~6 hrs)
 
-I spent around six hours on the Mood Tracker Robot PCB today, mostly untangling the last couple of `GND` connection errors and `0mil` clearance overlaps squeezed between `U2` and `CN1`. Tight spacing kept pinching off the ground pour, and `Alt+W` kept triggering browser shortcuts, so I stripped out the crowded tracks, manually routed the isolated ground pins, and rebuilt the copper pour (`Shift+B`).
+I spent around six hours on the Mood Tracker Robot PCB today(ik this should not take as much time but this is my first project after all), mostly untangling the last couple of `GND` connection errors and `0mil` clearance overlaps squeezed between `U2` and `CN1`. Tight spacing kept pinching off the ground pour, and `Alt+W` kept triggering browser shortcuts, so I stripped out the crowded tracks, manually routed the isolated ground pins, and rebuilt the copper pour (`Shift+B`).
 <img width="1221" height="814" alt="Screenshot 2026-12-05 143638" src="https://github.com/user-attachments/assets/592e469e-cd62-4350-a4a8-a6c2ca9c9c85" />
 
 <img width="1522" height="825" alt="Screenshot 2026-12-05 144826" src="https://github.com/user-attachments/assets/a184b4bf-66ec-4bd3-a2f3-6b646930c292" />
@@ -48,3 +48,19 @@ Today was supposed to be a chill CAD session. Instead, I spent half the afternoo
 * Buttons: Solved via off board wires.
 * Head: Tilting mechanism planned out in Onshape, Section View is keeping me honest.
 * Mental state: Ready to print something before I change my mind again.(watched a lot of tutorials on youtube but I am still clueless.):(
+
+# dev log: moodbot :)
+
+## date: December 8, 2026 (2 hrs)
+
+Today I finally figured out how to make the head tilt. I have been dwelling on this single mechanical problem like my life depends on it, and after a few failed attempts and questionable CAD choices, the neck joint actually makes sense now :)
+Tbh I can't even figure out how to conncet servo with head and neck, it literally drove me crazy.
+
+### what happened today
+* **the tilt mechanism:** figured out how to mount the SG90 micro servo horizontally inside the neck so the head can nod properly.
+* **head dimensions:** planned out the head and pivot measurements so everything fits together nicely and stays proportional.(dont want any issues later btw)
+* **scrapped ideas:** failed a couple of earlier mount designs before landing on a setup that actually works in real life. Im not totally sure about it tho.
+
+### note
+I am still a beginner at 3D CAD and hardware enclosures, so my apologies :) learning as I go.
+this CAD thing is frying me but Im having fun too.
