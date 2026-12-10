@@ -64,3 +64,17 @@ Tbh I can't even figure out how to conncet servo with head and neck, it literall
 ### note
 I am still a beginner at 3D CAD and hardware enclosures, so my apologies :) learning as I go.
 this CAD thing is frying me but Im having fun too.
+
+## December 10, 2026 - Finished the robot head and wrapped up CAD (2.5hrs)
+
+Finally got the rest of the CAD done so I never have to fight Onshape's Shell tool again. 
+
+Spent the last two hours fighting for my life trying to hollow out this 64x30*64mm robot head without Onshape throwing a tantrum and exploding the neck joint. Had to physically yank the head block away from the body using Transform just so the software would stop trying to shell the entire robot into a paper bag andd here we go again!! It was not letting me transform the head at all so I made the head again in another part, cut out the 25x14mm window for the 0.96" OLED screen (shifted down a bit so the top header pins actually fit instead of snapping off), and then I added fillet in all corners. I also added two cute ahh ears in the top of the head to make it cuter.
+<img width="1910" height="863" alt="Screenshot 2026-12-10 223104" src="https://github.com/user-attachments/assets/a635e9d2-5df8-4429-af41-7fd246860039" />
+Honestly a miracle nothing is red in the feature tree rn. The body (69.55 x 65.24 x 60mm), USB-C cutout, switch holes, and head shell are all completely done.
+<img width="1900" height="861" alt="Screenshot 2026-12-10 223211" src="https://github.com/user-attachments/assets/f158ded0-ac73-45b3-86f4-57bc6aeda89e" />
+
+### What's left
+- Export the STLs and 3D print everything
+- Actually assemble the physical parts and pray my tolerances don't require a Dremel
+- Write the codes.
